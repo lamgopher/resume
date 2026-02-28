@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">Rail Murtazin - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="resume-page">
+        <article class="resume-sheet">
+            <header class="resume-header">
+                <h1 data-i18n="name">Rail Murtazin</h1>
+                <p class="resume-role" data-i18n="role">Senior Golang Developer (Microservices, High-Performance Systems, Database Optimization)</p>
+                <p class="resume-contacts">
+                    <a href="mailto:rail.mur@pm.me">rail.mur@pm.me</a> |
+                    <a href="https://t.me/iamgopher" target="_blank" rel="noopener noreferrer">Telegram</a> |
+                    <a href="https://wa.me/37254021120" target="_blank" rel="noopener noreferrer">WhatsApp</a> |
+                    <a href="https://www.linkedin.com/in/lamgopher" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </p>
+            </header>
+
+            <section class="resume-section">
+                <h2 data-i18n="section.summary">SUMMARY</h2>
+                <p data-i18n="summary">
+                    Senior Golang Developer with 5+ years of experience specializing in building and scaling high-load microservices for
+                    platforms handling over 100k daily transactions. Proven ability to diagnose and resolve deep-seated performance
+                    issues, demonstrated by cutting database I/O wait from 70% to 30% and reducing critical data handling errors by
+                    90%. I excel at transforming system architecture to improve reliability and performance.
+                </p>
+            </section>
+
+            <section class="resume-section">
+                <h2 data-i18n="section.skills">SKILLS</h2>
+                <p data-i18n="skills">
+                    Golang | PostgreSQL | Docker | REST API | gRPC | Microservices | Apache Kafka | RabbitMQ | Clean Architecture | Git
+                    | Unit Testing | Concurrency Patterns | Elastic Stack (ELK) | Prometheus | Grafana | OpenTelemetry | Data Structures |
+                    Algorithms | JSON | Postman API | Splunk
+                </p>
+            </section>
+
+            <section class="resume-section">
+                <h2 data-i18n="section.experience">PROFESSIONAL EXPERIENCE</h2>
+
+                <article class="job">
+                    <div class="job-line">
+                        <h3 data-i18n="job1.company">Insurance Company</h3>
+                        <span data-i18n="job1.location">Remote</span>
+                    </div>
+                    <div class="job-line job-meta">
+                        <p class="job-title" data-i18n="job1.title">Golang Developer</p>
+                        <p data-i18n="job1.period">February 2023 - Present • 2 years 10 months</p>
+                    </div>
+                    <p class="job-summary" data-i18n="job1.summary">
+                        Building and optimizing backend services for a large insurance platform processing up to 100,000 policies and
+                        transactions daily.
+                    </p>
+                    <ul>
+                        <li data-i18n="job1.bullet1">
+                            Designed and implemented a new observability stack using OpenTelemetry, which cut mean-time-to-resolution
+                            (MTTR) for production bugs from hours to minutes
+                        </li>
+                        <li data-i18n="job1.bullet2">
+                            Re-architected the client card linkage service to enforce data consistency, eliminating 90% of duplicate records
+                        </li>
+                        <li data-i18n="job1.bullet3">
+                            Developed a real-time analytics microservice in Go to power sales dashboards, providing agents with instant
+                            performance data that increased their KPI
+                        </li>
+                        <li data-i18n="job1.bullet4">
+                            Eliminated a critical database bottleneck by identifying slow queries with pg_profile and optimizing queries and
+                            indexes, cutting I/O wait from 70% to 30% during peak loads
+                        </li>
+                        <li data-i18n="job1.bullet5">
+                            Transitioned the team to trunk-based development with feature flags, enabling continuous delivery and
+                            reducing release cycles while minimizing deployment risks
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <div class="job-line">
+                        <h3 data-i18n="job2.company">Tages Jump</h3>
+                        <span data-i18n="job2.location">On-site</span>
+                    </div>
+                    <div class="job-line job-meta">
+                        <p class="job-title" data-i18n="job2.title">Golang Developer</p>
+                        <p data-i18n="job2.period">September 2020 - January 2023 • 2 years 4 months</p>
+                    </div>
+                    <p class="job-summary" data-i18n="job2.summary">Building backend services for a construction materials marketplace.</p>
+                    <ul>
+                        <li data-i18n="job2.bullet1">
+                            Built and integrated an Elasticsearch-based full-text search, reducing average query latency by 70% (from ~2s to
+                            600ms) and improving search result relevance
+                        </li>
+                        <li data-i18n="job2.bullet2">
+                            Engineered a zero-downtime migration of 50,000+ user profiles from a legacy app to a new using a RabbitMQ-based event-driven approach
+                        </li>
+                        <li data-i18n="job2.bullet3">
+                            Rewrote a core task-reassignment algorithm, which eliminated assignment race conditions, reduced "lost tasks"
+                            to zero
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="resume-section">
+                <h2 data-i18n="section.education">EDUCATION</h2>
+                <div class="edu-line">
+                    <h3 data-i18n="edu.university">Ufa University of Science and Technology</h3>
+                    <span data-i18n="edu.location">Ufa, Russia</span>
+                </div>
+                <div class="edu-line edu-meta">
+                    <p class="job-title" data-i18n="edu.degree">Software Engineering</p>
+                    <p data-i18n="edu.level">Bachelor</p>
+                </div>
+            </section>
+
+
+        </article>
+    </main>
+    <div class="lang-switcher">
+        <button id="lang-btn" onclick="i18n.toggleLang()">RU</button>
+        <button id="pdf-btn" onclick="downloadPDF()">PDF</button>
+    </div>
+    <script src="i18n.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+function downloadPDF() {
+    const lang = i18n.getCurrentLang();
+    const filename = lang === 'ru'
+        ? 'Раиль_Муртазин_Резюме.pdf'
+        : 'Rail_Murtazin_Resume.pdf';
+
+    const element = document.querySelector('.resume-sheet');
+    const uiButtons = document.querySelector('.lang-switcher');
+    uiButtons.style.visibility = 'hidden';
+
+    html2canvas(element, { scale: 2, useCORS: true, letterRendering: true })
+        .then(canvas => {
+            const a4W = 210, a4H = 297; // mm
+            const aspect = canvas.height / canvas.width;
+
+            // Fit to A4 width; if content overflows A4 height — scale down to fit exactly
+            let imgW = a4W;
+            let imgH = a4W * aspect;
+            if (imgH > a4H) {
+                imgH = a4H;
+                imgW = a4H / aspect;
+            }
+
+            const xOff = (a4W - imgW) / 2;
+
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
+            doc.addImage(canvas.toDataURL('image/jpeg', 0.98), 'JPEG', xOff, 0, imgW, imgH);
+
+            // Add clickable link annotations over the rasterised image
+            const elemRect = element.getBoundingClientRect();
+            const scaleX = imgW / elemRect.width;
+            const scaleY = imgH / elemRect.height;
+            element.querySelectorAll('a[href]').forEach(a => {
+                const r = a.getBoundingClientRect();
+                doc.link(
+                    xOff + (r.left - elemRect.left) * scaleX,
+                    (r.top  - elemRect.top)  * scaleY,
+                    r.width  * scaleX,
+                    r.height * scaleY,
+                    { url: a.href }
+                );
+            });
+
+            doc.save(filename);
+            uiButtons.style.visibility = 'visible';
+        });
+}
+    </script>
+</body>
+</html>

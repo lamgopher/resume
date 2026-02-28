@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d8d8d8;
+    color: #1f1f1f;
+    font-family: "SF Pro Display", "SF Pro Text", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.35;
+}
+
+.resume-page {
+    padding: 28px 12px;
+}
+
+.resume-sheet {
+    width: min(100%, 210mm);
+    min-height: 297mm;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 12mm;
+    font-size: 11pt;
+}
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.resume-header h1 {
+    font-size: 29px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 2px;
+}
+
+.resume-role {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.resume-contacts {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.resume-contacts a {
+    color: #3b4ecf;
+    text-decoration: underline;
+}
+
+.resume-section {
+    margin-top: 12px;
+}
+
+.resume-section h2 {
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #1f1f1f;
+    margin-bottom: 8px;
+    padding-bottom: 1px;
+}
+
+.resume-section p {
+    font-size: 15px;
+}
+
+.job {
+    margin-top: 10px;
+}
+
+.job:first-of-type {
+    margin-top: 0;
+}
+
+.job-line,
+.edu-line {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.job-line h3,
+.edu-line h3 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.job-line span,
+.edu-line span {
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.job-meta,
+.edu-meta {
+    margin-top: 2px;
+}
+
+.job-meta p,
+.edu-meta p {
+    font-size: 15px;
+}
+
+.job-title {
+    font-style: italic;
+    font-weight: 600;
+}
+
+.job-summary {
+    margin-top: 4px;
+}
+
+.job ul {
+    margin: 4px 0 0 20px;
+}
+
+.job li {
+    margin-bottom: 2px;
+}
+
+.lang-switcher {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+}
+
+.lang-switcher button {
+    background: #3b4ecf;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.lang-switcher button:hover {
+    background: #2d3da8;
+}
+
+@media print {
+    .lang-switcher { display: none; }
+}
+
+@media (max-width: 900px) {
+    .resume-page {
+        padding: 10px 0;
+    }
+
+    .resume-sheet {
+        width: 100%;
+        min-height: auto;
+        padding: 20px 16px;
+    }
+
+    .resume-header h1 {
+        font-size: 26px;
+    }
+
+    .resume-role,
+    .resume-contacts,
+    .resume-section p,
+    .job-line h3,
+    .job-line span,
+    .job-meta p,
+    .edu-line h3,
+    .edu-line span,
+    .edu-meta p {
+        font-size: 14px;
+    }
+}
